@@ -1,0 +1,135 @@
+{
+    "version": 1,
+    "concerts": {
+        "5605": {
+            "artists": [
+                {
+                    "name": "Camilla Minarov",
+                    "role": "flute"
+                },
+                {
+                    "name": "John Scholey",
+                    "role": "tenor"
+                },
+                {
+                    "name": "Raina Chen",
+                    "role": "piano"
+                },
+                {
+                    "name": "Daniel Gordon",
+                    "role": "piano"
+                }
+            ],
+            "intro": [
+                "Another opportunity to hear work by students on solo performance courses in the School of Music.",
+                "PROGRAMME",
+                "Performed by Camilla Minarov (flute) and Daniel Gordon (piano):",
+                "Performed by John Scholey (tenor) and Daniel Gordon (piano):",
+                "Performed by Raina Chen (piano):",
+                "Performed by John Scholey (tenor) and Daniel Gordon (piano):"
+            ],
+            "notes": [
+                "Cécile Chaminade - Sérénade Aux Etoiles (1911)",
+                "Cecile Chaminade was a French composer and pianist, living from 1857 to 1944. She is best known for her Concertino (1902) for flute and orchestra in D major, Op. 107, although Sérénade aux Étoiles, debuted in 1911, was released at the peak of her international fame and also warmly received.",
+                "Sérénade Aux Étoiles translates to a “serenade to the stars”, featuring a carefree melody and flexible movement between low and higher registers. Its bell tones and arpeggiated chords evoke a sensation of twinkling stars to the listener. The piece is influenced by atmospheric French impressionism, although is quite gentle and relaxed compared to other flute repertoire of that time.\nGabriel Fauré - Fantasie (1898)",
+                "Gabriel Fauré is a late-Romantic French composer, living from 1845 to 1924. His most notable compositions are Pavane, Sicilienne, and Après un Rêve, and is considered to be one of the key links between the Romanticism and Modernism period, inspiring other twentieth century composers through his emotional expression and delicate tonal colours.",
+                "The first half of the Fantasie, Andantino, is highly melancholic and lyrical, featuring mysterious chromatic shifts. I have done the best I can to give this section space to breathe, which helps its rich and mysterious feel.",
+                "The second half, Allegro, is contrastingly bright, playful, and cheerful. The melodic themes from the first half still make an appearance, but overall it is agile and brisk.\nFranz Schubert - Heidenröslein",
+                "Schubert composed this piece in 1817, using words from a poem written by his friend, Franz von Schober (1796–1882). It stands out as one of the most acclaimed and recognised individual lieder from his oeuvre — a fact often attributed to its elegant musical simplicity. Many performers also feel a connection to the text, which acts as an ode, or perhaps a love song, dedicated to the art of music.",
+                "Du holde Kunst, in wieviel grauen Stunden,\nWo mich des Lebens wilder Kreis umstrickt,\nHast du mein Herz zu warmer Lieb entzunden,\nHast mich in eine bessre Welt entrückt!",
+                "Oft hat ein Seufzer, deiner Harf entflossen,\nEin süsser, heiliger Akkord von dir\nDen Himmel bessrer Zeiten mir erschlossen,\nDu holde Kunst, ich danke dir dafür!",
+                "Beloved art, in how many a bleak hour,\nwhen I am enmeshed in life’s tumultuous round,\nhave you kindled my heart to the warmth of love,\nand borne me away to a better world!",
+                "Often a sigh, escaping from your harp,\na sweet, celestial chord\nhas revealed to me a heaven of happier times.\nBeloved art, for this I thank you!",
+                "Franz Schubert - An die Musik",
+                "Schubert set this poem by Johann Wolfgang von Goethe (1749–1832) to music in 1815 — his 24th lied using Goethe’s words. Although the text appears light-hearted on first inspection, the floral metaphor used throughout conceals the desperate plight of a young woman: she attempts to resist the advances of a young man, and although she tries to protect herself with her thorn, he does not relent, plucking her from the hedge in which she grows. Schubert leans into the dissonance between the superficial and deeper meanings of the text, setting it to a jolly, carefree tune, and leaving the performer space to imagine their own interpretation of the text as they navigate the simple strophic form of the piece.",
+                "Sah ein Knab’ ein Röslein stehen,\nRöslein auf der Heiden,\nWar so jung und morgenschön,\nLief er schnell, es nah zu sehn,\nSah’s mit vielen Freuden.\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.",
+                "Knabe sprach: Ich breche dich,\nRöslein auf der Heiden!\nRöslein sprach: Ich steche dich,\nDass du ewig denkst an mich,\nUnd ich will’s nicht leiden.\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.",
+                "Und der wilde Knabe brach\n’S Röslein auf der Heiden;\nRöslein wehrte sich und stach,\nHalf ihm doch kein Weh und Ach,\nMusst es eben leiden.\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.",
+                "A boy saw a wild rose\ngrowing in the heather;\nit was so young, and as lovely as the morning.\nHe ran swiftly to look more closely,\nlooked on it with great joy.\nWild rose, wild rose, wild rose red,\nwild rose in the heather.",
+                "Said the boy: I shall pluck you,\nwild rose in the heather!\nSaid the rose: I shall prick you\nso that you will always remember me.\nAnd I will not suffer it.\nWild rose, wild rose, wild rose red,\nwild rose in the heather.",
+                "And the impetuous boy plucked\nthe wild rose from the heather;\nthe rose defended herself and pricked him,\nbut her cries of pain were to no avail;\nshe simply had to suffer.\nWild rose, wild rose, wild rose red,\nwild rose in the heather.",
+                "Fanny Henselt - Nachtwanderer",
+                "Fanny Hensel, née Mendelssohn, was the oldest of four children, including renowned composer Felix Mendelssohn. Although she composed more than 450 pieces, including over 250 lieder, societal conventions regarding women at the time resulted in much of her output going unpublished during her lifetime. Six of her songs were published under her brother Felix’s name, before she eventually published her Opus 1, a collection of six lieder, just one year before her death.",
+                "For many years after her death, Hensel’s music received relatively little attention, and her Easter Sonata was incorrectly credited to Felix until 2010. Since the 1980s, Fanny’s music has become better known, with more thorough research beginning in the 1990s into her life and works.",
+                "Fanny published Nachtwanderer in her Opus 7, the final publication before her death. She used the words of the poem Nachts by Joseph Freiherr von Eichendorff (1788–1857), which appeared in his 1837 collection Gedichte. The poem follows a solitary figure wandering through a moonlit landscape, where the sounds around them combine into a mysterious ‘night-song’. As the soundscape begins to bewilder the wanderer, making them imagine their own singing as from within a dream, Hensel launches into a dramatic climax in her writing — thunderous piano meeting a surging vocal line to portray the wanderer’s confusion.",
+                "Ich wandre durch die stille Nacht,\nDa schleicht der Mond so heimlich sacht\nOft aus der dunklen Wolkenhülle,\nUnd hin und her im Tal,\nErwacht die Nachtigall\nDann wieder alles grau und stille.",
+                "O wunderbarer Nachtgesang,\nVon fern im Land der Ströme Gang,\nLeis Schauern in den dunklen Bäumen --\nWirr'st die Gedanken mir,\nMein irres Singen hier\nIst wie ein Rufen nur aus Träumen.",
+                "I wander through the quiet night;\nthe moon floats so secretly and gently,\noften emerging from a dark cover of clouds.\nAnd here and there in the valley\na nightingale awakens\nbut then all is gray and still again.",
+                "O wonderful night-song\nfrom distant parts - the rushing of a stream\nand the soft shuddering in the dark trees\nconfuse my thoughts.\nMy clamorous singing here\nis only like a cry from my dreams.",
+                "Ludwig van Beethoven - Adelaide",
+                "Beethoven composed Adelaide in his mid twenties, around 1795, while he was at the beginning of his career in Vienna. The poem was written by Friedrich von Matthisson (1761–1831), whom Beethoven greatly admired and dedicated this piece to — he later sent Friedrich a copy of the score, including a letter in which he wrote, “My most ardent wish will be fulfilled if you are not dissatisfied with the manner in which I have set your heavenly \"Adelaide\" to music”.",
+                "Adelaide is through-composed, with two distinct sections: the first is slower, marked larghetto, and covers the first three stanzas of the poem, in which a lover visualises his beloved in everything he sees and hears. While the last stanza of the poem describes the lover’s death and undying love, Beethoven marks the tempo allegro molto, launching into an upbeat, almost ecstatic second section that stands in stark contrast to the text.",
+                "Einsam wandelt dein Freund im Frühlingsgarten,\nMild vom lieblichen Zauberlicht umflossen,\nDas durch wankende Blütenzweige zittert,\nAdelaide!",
+                "In der spiegelnden Flut, im Schnee der Alpen,\nIn des sinkenden Tages Goldgewölken,\nIm Gefilde der Sterne strahlt dein Bildnis,\nAdelaide!",
+                "Abendlüfte im zarten Laube flüstern,\nSilberglöckchen des Mais im Grase säuseln,\nWellen rauschen und Nachtigallen flöten:\nAdelaide!",
+                "Einst, o Wunder! entblüht auf meinem Grabe\nEine Blume der Asche meines Herzens;\nDeutlich schimmert auf jedem Purpurblättchen:\nAdelaide!",
+                "Your friend wanders lonely in the spring garden,\nGently bathed in the magical sweet light\nThat shimmers through swaying boughs in bloom,\nAdelaide!",
+                "In the mirroring waves, in the Alpine snows,\nIn the golden clouds of the dying day,\nIn the fields of stars your image shines,\nAdelaide!",
+                "Evening breezes whisper in the tender leaves,\nThe silvery bells of May rustle in the grass,\nWaves rush and nightingales sing:\nAdelaide!",
+                "One day, O miracle! there shall bloom on my grave\nA flower from the ashes of my heart;\nOn every purple leaf shall clearly shimmer:\nAdelaide!",
+                "Gao Weijie - Winter Snow",
+                "This tender lyrical piece draws from a well-known Taiwanese melody. Gentle, flowing lines carry quiet warmth and nostalgia, reimagined for solo piano to capture the soft, subtle charm of traditional Chinese folk music. Yuxian was born into Japanese-ruled Taiwan, and later in his career, much of his music was surpressed because of its Taiwanese Hokkien origins. He also worked as a teacher and as a translator. He died of ill health, likely worsened by his unsettled life. He has an asteroid named after him.\nDeng Yuxian - Spring Wind",
+                "Winter Snow paints a quiet, evocative soundscape of snowfall. With delicate textures and restrained expression, it creates a still, introspective musical scene, reflecting the unique aesthetic of contemporary Chinese piano music. Weijie is a Chinese composer witih a strong interest in the contemporary: he was a pioneer of modern classical music in the country.\nThree songs by George Butterworth",
+                "I. I Fear Thy Kisses\nComposed in 1909, I Fear Thy Kisses is one of Butterworth’s earliest surviving songs. The poem, by Percy Bysshe Shelley (1792–1822), expresses the turmoil of a speaker who confesses both his unyielding love for his beloved and his fear of romantic requital. Butterworth reflects this inner discord and agitation with a restless harmonic language, moving between major and minor tonalities without settling for long — the piece even ends in B-flat minor rather than returning to its opening F minor. The dynamic between the voice and the piano heightens this effect, bookending the song with a hesitant dialogue between the lines and developing into a complex, energetic texture as the piece reaches its emotional climax.\nI fear thy kisses, gentle maiden;\nThou needest not fear mine;\nMy spirit is too deeply laden\nEver to burden thine.\nI fear thy mien, thy tones, thy motion;\nThou needest not fear mine;\nInnocent is the heart's devotion\nWith which I worship thine.",
+                "II. Requiescat\nOscar Wilde (1854-1900) wrote Requiescat in 1874 in memory of his younger sister, Isola, who died in 1867 aged 9. A requiescat is a prayer for the repose of the dead: through this poem, Wilde remembers his sister and expresses his grief. Butterworth composed his setting of Requiescat in 1911, using similar techniques in this song as in his Loveliest of Trees – a speech-like vocal line accompanied by haunting, meditative piano.\nTread lightly, she is near\nUnder the snow,\nSpeak gently, she can hear\nThe daisies grow.\nAll her bright golden hair\nTarnished with rust,\nShe that was young and fair\nFallen to dust.\nLily-like, white as snow,\nShe hardly knew\nShe was a woman so\nSweetly she grew.\nCoffin-board, heavy stone,\nLie on her breast.\nI vex my heart alone,\nShe is at rest.\nPeace, Peace, she cannot hear\nLyre or sonnet,\nAll my life’s buried here,\nHeap earth upon it.",
+                "III. I Will Make You Brooches\nI Will Make You Brooches is the eleventh poem in Songs of Travel and Other Verses, a posthumously released book of poetry by Robert Louis Stevenson (1850-1894). This poem is more often presented through music as The Roadside Fire, the third song in the well-known song cycle Songs of Travel, composed by Ralph Vaughan Williams (1872-1958). Butterworth set the words to a brisk, catchy tune in triple time, drawing on the poem’s whimsical vision of love and life’s simple pleasures.",
+                "I will make you brooches and toys for your delight\nOf bird-song at morning and star-shine at night,\nI will make a palace fit for you and me\nOf green days in forests, and blue days at sea.",
+                "I will make my kitchen, and you shall keep your room,\nWhere white flows the river and bright blows the broom;\nAnd you shall wash your linen and keep your body white\nIn rainfall at morning and dewfall at night.",
+                "And this shall be for music when no one else is near,\nThe fine song for singing, the rare song to hear!\nThat only I remember, that only you admire,\nOf the broad road that stretches and the roadside fire.\nBIOGRAPHIES",
+                "Camilla Minarov is a current second-year international student from the United States, studying English and Music at the University of Leeds. Her performance experience ranges from solo performance, youth philharmonics, regional honor bands, and even marching bands. She particularly enjoys performing French or Russian romantic music.",
+                "Camilla has performed in a few notable venues, such as the Birmingham Symphony Hall and the Sheldonian Theatre at the University of Oxford. Notable music teachers to her life are Susan McCamely, Shirleen Lee, Matt Matsushino, Gilbert Matsushino, Suzette Battan, Jennifer George, and Luke O’Toole. While at the University of Leeds, Camilla is principal flute of the University’s Symphonic Wind Orchestra and focuses on solo performance. She also writes for the music section of the University’s student newspaper, The Gryphon.",
+                "John Scholey is a classical tenor from Leeds. He has sung from an early age in various accomplished choirs and currently holds a choral scholarship with the choir of Leeds Minster. John sings locally with St Peter’s Singers of Leeds, Leeds Guild of Singers, Clothworkers Consort of Leeds, Leeds Baroque, and Leodis Consort.",
+                "Further afield, John joined the Royal Academy of Music Chamber Choir and Queens’ College Chapel Choir, Cambridge, on international tours to Germany and Spain. John also held the position of second tenor Section Leader for three years in the National Youth Choir and continues to sing with NYC’s 18–25 choir and National Youth Voices. Notable engagements with NYC include an international tour to South Africa, five BBC Proms, and the 2023 Royal Variety Performance. Through NYC, John has also collaborated with the Aurora Orchestra under Nicholas Collon, the BBC Singers under Sofi Jeannin, the Orchestral Qawwali Project, Melanie C, Queen, The Swingles, and John Rutter.",
+                "Alongside his choral work, John is developing his solo career and has performed as a soloist in concerts across Yorkshire, including recitals at the University of Leeds and Ripon Cathedral. He appeared on screen as a choir member in Nicholas Hytner and Alan Bennett’s film The Choral and is credited as a soloist on several NYC albums.",
+                "Raina Yutong Chen is a postgraduate piano student on the joint programme between Guangdong University of Foreign Studies and the University of Leeds. Having studied piano for twenty years, she specialises in late Romantic Russian repertoire and Chinese piano music. She has received awards in numerous international piano competitions.",
+                "Dan Gordon is a Senior Teaching Fellow in Performance and accompanist at the University of Leeds' School of Music. He is also the Accompanist and Assistant Chorus-Master of Huddersfield Choral Society, Conductor of the Huddersfield Singers, and Choir-Master and Organist of St. John the Baptist, Adel. As a freelancer, Dan has played for many organisations, including Black Dyke Band the CBSO Chorus, Manchester Camerata, Opera North, and Leeds Festival Chorus. He is the voluntary music director for the Leeds NHS Trust."
+            ],
+            "base": {
+                "artists": [
+                    {
+                        "name": "Camilla Minarov",
+                        "role": "flute"
+                    },
+                    {
+                        "name": "Daniel Gordon",
+                        "role": "piano"
+                    },
+                    {
+                        "name": "John Scholey",
+                        "role": "tenor"
+                    },
+                    {
+                        "name": "Raina Chen",
+                        "role": "piano"
+                    }
+                ],
+                "intro": [
+                    "Another opportunity to hear work by students on solo performance courses in the School of Music.",
+                    "PROGRAMME",
+                    "Performed by Camilla Minarov (flute) and Daniel Gordon (piano):",
+                    "Performed by John Scholey (tenor) and Daniel Gordon (piano):",
+                    "Performed by Raina Chen (piano):",
+                    "Performed by John Scholey (tenor) and Daniel Gordon (piano)",
+                    "PROGRAMME NOTES",
+                    "Cecile Chaminade was a French composer and pianist, living from 1857 to 1944. She is best known for her Concertino (1902) for flute and orchestra in D major, Op. 107, although Sérénade aux Étoiles, debuted in 1911, was released at the peak of her international fame and also warmly received.",
+                    "Sérénade Aux Étoiles translates to a “serenade to the stars”, featuring a carefree melody and flexible movement between low and higher registers. Its bell tones and arpeggiated chords evoke a sensation of twinkling stars to the listener. The piece is influenced by atmospheric French impressionism, although is quite gentle and relaxed compared to other flute repertoire of that time.",
+                    "Gabriel Fauré is a late-Romantic French composer, living from 1845 to 1924. His most notable compositions are Pavane, Sicilienne, and Après un Rêve, and is considered to be one of the key links between the Romanticism and Modernism period, inspiring other twentieth century composers through his emotional expression and delicate tonal colours.",
+                    "The first half of the Fantasie, Andantino, is highly melancholic and lyrical, featuring mysterious chromatic shifts. I have done the best I can to give this section space to breathe, which helps its rich and mysterious feel.",
+                    "The second half, Allegro, is contrastingly bright, playful, and cheerful. The melodic themes from the first half still make an appearance, but overall it is agile and brisk.",
+                    "This tender lyrical piece draws from a well-known Taiwanese melody. Gentle, flowing lines carry quiet warmth and nostalgia, reimagined for solo piano to capture the soft, subtle charm of traditional Chinese folk music. Yuxian was born into Japanese-ruled Taiwan, and later in his career, much of his music was surpressed because of its Taiwanese Hokkien origins. He also worked as a teacher and as a translator. He died of ill health, likely worsened by his unsettled life. He has an asteroid named after him."
+                ],
+                "notes": [
+                    "Winter Snow paints a quiet, evocative soundscape of snowfall. With delicate textures and restrained expression, it creates a still, introspective musical scene, reflecting the unique aesthetic of contemporary Chinese piano music. Weijie is a Chinese composer witih a strong interest in the contemporary: he was a pioneer of modern classical music in the country.",
+                    "BIOGRAPHIES",
+                    "Camilla Minarov is a current second-year international student from the United States, studying English and Music at the University of Leeds. Her performance experience ranges from solo performance, youth philharmonics, regional honor bands, and even marching bands. She particularly enjoys performing French or Russian romantic music.",
+                    "Camilla has performed in a few notable venues, such as the Birmingham Symphony Hall and the Sheldonian Theatre at the University of Oxford. Notable music teachers to her life are Susan McCamely, Shirleen Lee, Matt Matsushino, Gilbert Matsushino, Suzette Battan, Jennifer George, and Luke O’Toole. While at the University of Leeds, Camilla is principal flute of the University’s Symphonic Wind Orchestra and focuses on solo performance. She also writes for the music section of the University’s student newspaper, The Gryphon.",
+                    "John Scholey is a tenor from Leeds, currently in his second year of the BMus Music Performance degree at the University of Leeds. He has sung from a young age as a member of various high-level choirs, and currently performs locally with St Peter’s Singers of Leeds, Leeds Guild of Singers, Clothworkers Consort of Leeds, Leeds Baroque, Leeds Minster Choir, and Leodis Consort.",
+                    "John holds the position of Tenor 2 Section Leader as a member of the National Youth Choir (NYC) and National Youth Voices (NYV). Notable engagements with these choirs include a recent international tour to South Africa, five BBC Proms, and the 2023 Royal Variety Performance, alongside collaborations with Nicholas Collon and the Aurora Orchestra, Sofi Jeannin and the BBC Singers, Brian May and Roger Taylor, The Orchestral Qawwali Project, The Swingles, and John Rutter.",
+                    "Beyond NYC, John was recently invited to take part in a residential project at a monastery in southern Germany with the Royal Academy of Music’s Chamber Choir, and appears as a choir member in Alan Bennett’s new film The Choral. He is developing his solo career, having recently performed in concerts at Acomb Methodist Church, the University of Leeds, and Ripon Cathedral. He is also credited as a soloist on several NYC albums.",
+                    "Raina Yutong Chen is a postgraduate piano student on the joint programme between Guangdong University of Foreign Studies and the University of Leeds. Having studied piano for twenty years, she specialises in late Romantic Russian repertoire and Chinese piano music. She has received awards in numerous international piano competitions.",
+                    "Dan Gordon is a Senior Teaching Fellow in Performance and accompanist at the University of Leeds' School of Music. He is also the Accompanist and Assistant Chorus-Master of Huddersfield Choral Society, Conductor of the Huddersfield Singers, and Choir-Master and Organist of St. John the Baptist, Adel. As a freelancer, Dan has played for many organisations, including Black Dyke Band the CBSO Chorus, Manchester Camerata, Opera North, and Leeds Festival Chorus. He is the voluntary music director for the Leeds NHS Trust."
+                ]
+            }
+        }
+    }
+}
